@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
   "projectId": "mojis-heritage-ae06c",
-  "lastScheduledSyncAt": "2026-12-01T22:02:33.373Z",
+  "lastScheduledSyncAt": "2026-12-03T03:16:41.225Z",
   "totalRecords": 27,
   "publishedCount": 19,
   "pendingReviewCount": 8,
   "providerStatuses": {
     "met_museum": {
       "status": "healthy",
-      "lastSyncAt": "2026-12-01T22:02:34.356Z",
+      "lastSyncAt": "2026-12-03T03:16:41.565Z",
       "fetchedCount": 6,
       "publishedCount": 6,
       "pendingReviewCount": 0,
@@ -16,7 +16,7 @@
     },
     "wikipedia_nigeria": {
       "status": "healthy",
-      "lastSyncAt": "2026-12-01T22:02:34.571Z",
+      "lastSyncAt": "2026-12-03T03:16:43.130Z",
       "fetchedCount": 10,
       "publishedCount": 10,
       "pendingReviewCount": 0,
@@ -24,7 +24,7 @@
     },
     "wikimedia_commons": {
       "status": "healthy",
-      "lastSyncAt": "2026-12-01T22:02:35.501Z",
+      "lastSyncAt": "2026-12-03T03:16:43.869Z",
       "fetchedCount": 5,
       "publishedCount": 0,
       "pendingReviewCount": 5,
@@ -67,7 +67,7 @@
         "ijebu"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:33.831Z",
+      "retrievedAt": "2026-12-03T03:16:41.325Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -107,7 +107,7 @@
         "edo peoples"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:33.938Z",
+      "retrievedAt": "2026-12-03T03:16:41.374Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -147,7 +147,7 @@
         "edo peoples"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.037Z",
+      "retrievedAt": "2026-12-03T03:16:41.437Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -187,7 +187,7 @@
         "edo peoples"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.148Z",
+      "retrievedAt": "2026-12-03T03:16:41.470Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -227,7 +227,7 @@
         "edo peoples"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.260Z",
+      "retrievedAt": "2026-12-03T03:16:41.510Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -267,7 +267,7 @@
         "edo peoples"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.356Z",
+      "retrievedAt": "2026-12-03T03:16:41.565Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -307,7 +307,7 @@
         "ife"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.569Z",
+      "retrievedAt": "2026-12-03T03:16:43.128Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -351,7 +351,7 @@
         "nok culture"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.569Z",
+      "retrievedAt": "2026-12-03T03:16:43.129Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -393,7 +393,7 @@
         "ikenga"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.569Z",
+      "retrievedAt": "2026-12-03T03:16:43.129Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -433,7 +433,7 @@
         "sukur"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.570Z",
+      "retrievedAt": "2026-12-03T03:16:43.129Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -473,7 +473,7 @@
         "osun-osogbo"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.570Z",
+      "retrievedAt": "2026-12-03T03:16:43.129Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -514,7 +514,7 @@
         "igala"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.570Z",
+      "retrievedAt": "2026-12-03T03:16:43.129Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -553,7 +553,7 @@
         "efik"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.570Z",
+      "retrievedAt": "2026-12-03T03:16:43.130Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -593,7 +593,7 @@
         "kanuri"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.571Z",
+      "retrievedAt": "2026-12-03T03:16:43.130Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -634,7 +634,7 @@
         "akwete"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.571Z",
+      "retrievedAt": "2026-12-03T03:16:43.130Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -673,7 +673,7 @@
         "benin city"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:34.571Z",
+      "retrievedAt": "2026-12-03T03:16:43.130Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -713,7 +713,10 @@
         "igbo ukwu"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:35.501Z",
+      "retrievedAt": "2026-12-03T03:16:43.869Z",
+      "reviewerNotes": "",
+      "reviewedBy": "",
+      "reviewedAt": null,
       "fingerprint": "wikimedia_commons::commons-7010292::"
     },
     {
@@ -752,7 +755,7 @@
         "igbo ukwu"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:35.501Z",
+      "retrievedAt": "2026-12-03T03:16:43.869Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -794,7 +797,7 @@
         "igbo ukwu"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:35.501Z",
+      "retrievedAt": "2026-12-03T03:16:43.869Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
@@ -832,7 +835,10 @@
         "edo"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:35.501Z",
+      "retrievedAt": "2026-12-03T03:16:43.869Z",
+      "reviewerNotes": "",
+      "reviewedBy": "",
+      "reviewedAt": null,
       "fingerprint": "wikimedia_commons::commons-201730174::"
     },
     {
@@ -867,7 +873,7 @@
         "edo"
       ],
       "rejectionReason": null,
-      "retrievedAt": "2026-12-01T22:02:35.501Z",
+      "retrievedAt": "2026-12-03T03:16:43.869Z",
       "reviewerNotes": "",
       "reviewedBy": "",
       "reviewedAt": null,
